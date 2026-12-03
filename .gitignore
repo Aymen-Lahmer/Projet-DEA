@@ -1,0 +1,9 @@
+# Données volumineuses (ne pas envoyer sur GitHub)
+dataset.h5ad
+*.h5ad
+*.npz
+
+# Dossiers temporaires Python et Jupyter
+.ipynb_checkpoints/
+__pycache__/
+.venv/
